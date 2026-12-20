@@ -18,5 +18,5 @@ Arabic (native), English (fluent), Turkish (intermediate), French (basic)
 
 ## Contact
 
-- LinkedIn: [linkedin.com/in/mira-zahra](https://www.linkedin.com/in/mira-zahra)
+- LinkedIn: [linkedin.com/in/mira-zahra](https://www.linkedin.com/in/mira-zahra/)
 - Email: mirazahra1712@gmail.com
